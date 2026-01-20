@@ -1,0 +1,7 @@
+flask
+streamlit
+requests
+faiss-cpu
+sentence-transformers
+pymupdf
+numpy

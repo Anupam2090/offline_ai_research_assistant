@@ -1,0 +1,42 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data folders (PDFs & vector DB)
+data/uploaded_papers/
+data/vector_db/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Sensitive AI engine code
+backend/ai_engine/
+backend/knowledge_base/
+
+hide config containing Ollama URL or secrets
+backend/config.py
+
+# OS files
+*.swp
+*.swo
+
+
+*.docx
